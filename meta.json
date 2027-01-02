@@ -1,0 +1,55 @@
+{
+  "stand": "2027-01-01",
+  "erzeugt": "2027-01-02T09:01:27.708Z",
+  "quellen": {
+    "pr_hyras_1_2027_v6-1_de.nc": "2027-01-02T08:20:11.000Z",
+    "tas_hyras_1_2027_v6-1_de.nc": "2027-01-02T08:50:13.000Z",
+    "pr_hyras_1_2026_v6-1_de.nc": "2027-01-01T08:25:13.000Z",
+    "tas_hyras_1_2026_v6-1_de.nc": "2027-01-01T13:40:15.000Z",
+    "hurs_hyras_1_2027_v6-1_de.nc": "2027-01-02T08:50:13.000Z",
+    "hurs_hyras_1_2026_v6-1_de.nc": "2027-01-01T14:00:18.000Z",
+    "grids_germany_daily_evaporation_fao_2026_v1.1.nc": "2027-01-02T05:05:28.000Z",
+    "grids_germany_daily_evaporation_fao_2027_v1.1.nc": "2027-01-02T05:10:24.000Z"
+  },
+  "quelle": "Deutscher Wetterdienst, HYRAS-DE-PRE, -TAS und -HURS sowie tägliche Raster der FAO-Grasreferenzverdunstung (eigene Berechnung)",
+  "west": 5.8,
+  "south": 47.2,
+  "east": 15.1,
+  "north": 55.1,
+  "schritt": 0.0125,
+  "breite": 744,
+  "hoehe": 632,
+  "nodata": 255,
+  "fuellungMax": 254,
+  "skalen": {
+    "r7": 0.5,
+    "et7": 0.2,
+    "regen": 0.5,
+    "verdSumme": 0.5,
+    "tempSchritt": 0.3,
+    "tempOffset": -30
+  },
+  "tage": [
+    "2027-01-01",
+    "2026-12-31",
+    "2026-12-30",
+    "2026-12-29",
+    "2026-12-28",
+    "2026-12-27",
+    "2026-12-26",
+    "2026-12-25",
+    "2026-12-24",
+    "2026-12-23",
+    "2026-12-22",
+    "2026-12-21",
+    "2026-12-20",
+    "2026-12-19"
+  ],
+  "historie": 45,
+  "luftfeuchteTage": 10,
+  "verdunstung": {
+    "quelle": "dwd-fao",
+    "faoTage": 45,
+    "ersatzTage": []
+  }
+}
